@@ -22,32 +22,40 @@ function App() {
     { icon: <FaGithub size={46} />, name: "GitHub" },
   ];
 
-  const projects = [
-    {
-      name: "TaskFlow",
-      image: "/assets/taskflow.png",
-      desc: "Real-time Kanban task management app with drag-and-drop cards, Socket.IO live updates, JWT authentication, role-based access and MySQL database.",
-      tech: "React • Node.js • MySQL • Socket.IO • JWT",
-      github: "https://github.com/Saieswar667/azentrix-fullstack-task2",
-      live: "https://azentrix-fullstack-task2.vercel.app",
-    },
-    {
-      name: "Haett Partner Portal",
-      image: "/assets/haett.png",
-      desc: "Affiliate partner platform with partner applications, admin review flow, JWT authentication, Docker containerization, AWS EC2 deployment and GitHub Actions CI/CD.",
-      tech: "React • Express • SQLite • Docker • AWS EC2",
-      github: "https://github.com/Saieswar667/haett-partner-app",
-      live: "#",
-    },
-    {
-  name: "Personal Budget Tracker",
-  image: "/assets/budget.png",
-  desc: "Budget tracking dashboard to manage income and expenses with category-wise breakdown, Chart.js visualization and localStorage persistence.",
-  tech: "React • Tailwind • Chart.js • localStorage",
-  github: "https://github.com/Saieswar667/azentrix-fullstack-task1",
-  live:"https://azentrix-fullstack-task1.vercel.app",
-},
-  ];
+ const projects = [
+  {
+    name: "Discipline Tracker PWA",
+    image: "/assets/discipline.png",
+    desc: "A productivity-focused Progressive Web App for tracking daily habits, streaks, levels, badges, punishment reminders, Firebase push notifications and Firestore cloud sync.",
+    tech: "React • Firebase • Firestore • FCM • PWA • Vercel",
+    github: "https://github.com/Saieswar667/discipline-tracker",
+    live: "https://discipline-tracker-sooty.vercel.app",
+  },
+  {
+    name: "TaskFlow",
+    image: "/assets/taskflow.png",
+    desc: "Real-time Kanban task management app with drag-and-drop cards, Socket.IO live updates, JWT authentication, role-based access and MySQL database.",
+    tech: "React • Node.js • MySQL • Socket.IO • JWT",
+    github: "https://github.com/Saieswar667/azentrix-fullstack-task2",
+    live: "https://azentrix-fullstack-task2.vercel.app",
+  },
+  {
+    name: "Haett Partner Portal",
+    image: "/assets/haett.png",
+    desc: "Affiliate partner platform with partner applications, admin review flow, JWT authentication, Docker containerization, AWS EC2 deployment and GitHub Actions CI/CD.",
+    tech: "React • Express • SQLite • Docker • AWS EC2",
+    github: "https://github.com/Saieswar667/haett-partner-app",
+    live: "#",
+  },
+  {
+    name: "Personal Budget Tracker",
+    image: "/assets/budget.png",
+    desc: "Budget tracking dashboard to manage income and expenses with category-wise breakdown, Chart.js visualization and localStorage persistence.",
+    tech: "React • Tailwind • Chart.js • localStorage",
+    github: "https://github.com/Saieswar667/azentrix-fullstack-task1",
+    live: "https://azentrix-fullstack-task1.vercel.app",
+  },
+];
 
   return (
     <div className="min-h-screen bg-[#0b0b0b] text-white overflow-hidden">
@@ -189,7 +197,7 @@ function App() {
             <h3 className="text-3xl font-black text-[#f5c400]">Full Stack Developer Intern</h3>
             <p className="mt-2 font-bold">Azentrix Digital Services | June 2026 - Present</p>
             <ul className="mt-6 space-y-3 text-gray-300">
-              <li>• Designed and delivered 3 full-stack projects independently.</li>
+              <li>• Designed and delivered 4 full-stack projects independently.</li>
               <li>• Built real-time Kanban board using Socket.IO.</li>
               <li>• Implemented JWT authentication and role-based access control.</li>
               <li>• Deployed frontend on Vercel and backend on Render.</li>
